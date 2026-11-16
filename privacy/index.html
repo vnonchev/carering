@@ -22,7 +22,7 @@
 <a href="/" class="back">&larr; Back to CareRing</a>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: November 8, 2026</p>
+<p class="updated">Last updated: November 16, 2026</p>
 
 <p>CareRing ("we", "us", "our") is a family caregiver coordination app operated by Vasil Nonchev, based in Sofia, Bulgaria. This Privacy Policy explains how we collect, use, store, and protect your personal data when you use the CareRing mobile application, the Wear OS companion app and related services.</p>
 
@@ -40,24 +40,25 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
     <tr><th>Data</th><th>Source</th><th>Purpose</th></tr>
     <tr><td>Name</td><td>Google Sign-In</td><td>Display in care circles</td></tr>
     <tr><td>Email address</td><td>Google Sign-In</td><td>Account identification</td></tr>
-    <tr><td>Profile photo URL</td><td>Google Sign-In</td><td>Display in care circles</td></tr>
 </table>
 
 <h3>2.2 Health &amp; Care Data (entered by you)</h3>
 <table>
     <tr><th>Data</th><th>Purpose</th></tr>
-    <tr><td>Care recipient details (name, date of birth, photo, insurance provider &amp; policy number, emergency notes)</td><td>Identifying and coordinating care for the person being cared for</td></tr>
-    <tr><td>Medication names, dosages, schedules, prescriber</td><td>Medication tracking and reminders</td></tr>
+    <tr><td>Care recipient details (name, date of birth, primary diagnosis, insurance provider &amp; policy number, emergency notes)</td><td>Identifying and coordinating care for the person being cared for</td></tr>
+    <tr><td>Medication names, dosages, schedules, instructions, prescriber and pharmacy, and how a pill looks (colour, shape)</td><td>Medication tracking and reminders</td></tr>
     <tr><td>Medication administration logs</td><td>Adherence tracking</td></tr>
     <tr><td>Medication inventory (stock quantities, batches, expiry dates, storage locations, refills)</td><td>Stock tracking and low-stock / expiry alerts</td></tr>
     <tr><td>Storage locations you name (for example "Kitchen Cabinet", "Bathroom")</td><td>Organizing medication inventory by room. These are only labels: we never collect GPS or location data</td></tr>
-    <tr><td>Daily check-ins (mood, pain, sleep, appetite, mobility)</td><td>Wellness monitoring</td></tr>
-    <tr><td>Medical conditions (name, diagnosis date) and allergies (allergen, severity)</td><td>Medical information hub</td></tr>
+    <tr><td>Daily check-ins (mood, pain, sleep, appetite, mobility, notes)</td><td>Wellness monitoring</td></tr>
+    <tr><td>Medical conditions (name, diagnosis date, severity, notes) and allergies (allergen, severity, reaction)</td><td>Medical information hub</td></tr>
     <tr><td>Emergency contacts and emergency notes</td><td>Quick access to important contacts</td></tr>
     <tr><td>Appointments (type, doctor, location, address, phone, preparation and follow-up notes, date/time)</td><td>Care schedule coordination</td></tr>
     <tr><td>Care notes</td><td>Shared care documentation</td></tr>
     <tr><td>Task assignments</td><td>Caregiver coordination</td></tr>
     <tr><td>Home / household organization and care circle invitations</td><td>Grouping members and inviting caregivers</td></tr>
+    <tr><td>Emergency (SOS) alerts you send from the phone or the watch</td><td>Alerting the members of the care circle</td></tr>
+    <tr><td>Routines, achievements (streaks and milestones), your relationship to the care recipient and a nickname</td><td>Organizing care and showing progress</td></tr>
 </table>
 
 <h3>2.3 Technical Data (collected automatically)</h3>
@@ -68,6 +69,9 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
     <tr><td>App version, device model, OS version</td><td>Debugging and compatibility</td></tr>
     <tr><td>Time zone and notification preferences</td><td>Scheduling reminders at the right local time</td></tr>
     <tr><td>Subscription status (via RevenueCat)</td><td>Managing your plan and entitlements</td></tr>
+    <tr><td>IP address</td><td>Protecting the service against abuse (rate limits) and server request logs. Kept in server logs for 30 days</td></tr>
+    <tr><td>Install information from Google Play (install referrer)</td><td>Read once after install, to find an invite code or a referral code in the link you installed from</td></tr>
+    <tr><td>Account creation time, time of last use, the version and time of your consent, your email settings</td><td>Running the account and proving consent</td></tr>
     <tr><td>Your account identifier in our server logs and crash reports</td><td>Tracing a support request or a fault back to your own activity, so we can fix it without asking you for more information. This identifier is a random account reference — it is not your name or your email address, and it is never linked to health or care content in the log. Server logs are kept for 30 days and crash reports for 90 days (Section 7).</td></tr>
 </table>
 
@@ -80,7 +84,7 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
 </table>
 
 <h3>2.5 Problem Reports You Send Us</h3>
-<p>If you use <strong>Settings &rarr; Report a problem</strong>, the app prepares an email to <a href="mailto:support@carering.app">support@carering.app</a> and shows you its complete contents first. Nothing is transmitted until you send it yourself from your own email app, and you can edit or delete any part of it before you do.</p>
+<p>If you use <strong>Settings &rarr; Report a problem</strong>, the app prepares an email to <a href="mailto:support@carering.app">support@carering.app</a> and shows you its complete contents first. Nothing from the email is transmitted until you send it yourself from your own email app, and you can edit or delete any part of it before you do. One thing happens earlier: when you open this screen, the app stores the short report reference in our crash-reporting tool (Firebase Crashlytics, Section 5.2) next to your account identifier and device details, so that we can find the technical log for your report. This is sent the next time the app starts, even if you do not send the email.</p>
 <p>The prepared email contains a short report reference, your app version and build, your device model and Android version, your app language, your account identifier, your care circle identifier, and the time of your last successful sync. It deliberately contains <strong>no medication names, no names of people, no notes and no tasks</strong>, and we do not capture a screenshot or a recording of your screen. Anything else in the message is what you chose to write. We keep problem reports only as long as needed to resolve the issue and any follow-up with you.</p>
 
 <h3>2.6 People You Invite to a Household</h3>
@@ -88,16 +92,28 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
 <ul>
     <li>We send them one invite email through our email provider (Resend, see Section 5.2). The email is generic: it contains no household name, no name of yours and no care data.</li>
     <li>On the invite we store only a one-way code (a keyed hash) of the address, used to match the invite when they sign in, and may store a partly hidden, encrypted form of it (for example a***b@gmail.com) so you can see whom you invited. The full address is never stored on the invite.</li>
-    <li>To deliver the email, the full address is kept, encrypted, in our sending queue for up to 2 days after delivery (up to 30 days if delivery fails).</li>
+    <li>To deliver the email, the full address is kept, encrypted, in our sending queue for up to 3 days after delivery (up to 31 days if delivery fails).</li>
     <li>An unanswered invite expires after 7 days. Invite records are deleted when the household is deleted, or when you or the invited person delete a CareRing account.</li>
 </ul>
 <p>We use the address only to deliver and match this invite. The invited person can ask us to delete the invite at any time (Section 13).</p>
 
+<h3>2.7 The Referral Program ("Recommend CareRing")</h3>
+<p>When the referral program is offered, you can share a personal code so that you and a friend receive free Premium time. This section applies only if you share a code or use one.</p>
+<ul>
+    <li>We create a random referral code for your account. The code contains no personal data.</li>
+    <li>When someone uses a code, we store a referral record: the account that shared the code, the account that used it, the time, and the state of the reward.</li>
+    <li>The reward is given when the person who used the code logs their first dose. For this we check only that a logged dose exists, not which medication it was or when it was taken.</li>
+    <li>The person who shared the code sees in Settings how many people used their code and how many of them have not logged a first dose yet. They see numbers only, never names or care data. If you gave your code to one person, you will know that the number is about that person.</li>
+    <li>The free Premium time is added through our subscription processor (RevenueCat, Section 5.2). For this we send your account identifier (a random reference, not your name or email) and the length of the free time.</li>
+    <li>If you install the app from a referral link, the app reads the code from the install information of Google Play (Section 2.3), so that you do not have to type it.</li>
+    <li>So that one person can use a referral code only once, we keep a one-way code (a keyed hash) of the email address of the person who used the code on the referral record. This hash stays after that account is deleted. It cannot be turned back into the address. Apart from this hash, the referral record keeps no link to a deleted account.</li>
+</ul>
+
 <h2>3. Legal Basis for Processing (GDPR Article 6)</h2>
 <ul>
     <li><strong>Consent</strong> — You voluntarily provide health and care data by entering it into the app. Optional analytics (Section 2.4) runs only with your explicit opt-in consent.</li>
-    <li><strong>Contract performance</strong> — Processing is necessary to provide the CareRing service you signed up for.</li>
-    <li><strong>Legitimate interest</strong> — Crash reporting and technical diagnostics to maintain service quality; delivering a household invite to the email address you enter (Section 2.6).</li>
+    <li><strong>Contract performance</strong> — Processing is necessary to provide the CareRing service you signed up for, including the referral program when you share or use a code (Section 2.7).</li>
+    <li><strong>Legitimate interest</strong> — Crash reporting and technical diagnostics to maintain service quality; delivering a household invite to the email address you enter (Section 2.6); keeping the email hash on a referral record so that the reward cannot be claimed twice (Section 2.7).</li>
 </ul>
 <p>Health data is processed under GDPR Article 9(2)(a) — explicit consent. You may withdraw consent at any time by deleting your account.</p>
 
@@ -107,6 +123,8 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
     <li>Send push notifications and emails for medication reminders, task assignments, care updates, and optional daily digests, and the household invite emails you ask us to send</li>
     <li>Synchronize data between your devices and care circle members</li>
     <li>Generate care reports (PDF export) when you request them</li>
+    <li>If no phone in the circle can receive a push notification, send the same short notice by email. We also send a welcome email when you join a circle. Daily digest emails and critical-dose emails are sent only if you turn them on</li>
+    <li>Share with AI (Premium): the app builds a text summary on your phone. We do not send it to any AI service. It leaves your phone only when you share or copy it, and then the privacy rules of the app you choose apply</li>
     <li>Monitor app crashes and fix bugs</li>
 </ul>
 <p><strong>We do NOT:</strong></p>
@@ -121,19 +139,20 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
 <h2>5. Data Sharing</h2>
 
 <h3>5.1 With your care circle members</h3>
-<p>When you join a care circle, other members of that circle can see the care data within it (medications, tasks, check-ins, notes, medical info). You control which circles you join and can leave at any time.</p>
+<p>When you join a care circle, other members of that circle can see the care data within it (medications, tasks, check-ins, notes, medical info). You control which circles you join. You can leave a circle at any time, unless you are its owner; the owner can delete the circle. Members of your household can see the household's medication cabinet: medication names, stock, batches, storage locations and inventory history.</p>
 
 <h3>5.2 Third-party service providers</h3>
 <p>The providers below act only as processors on our behalf. Because Google Firebase, Resend and RevenueCat are operated by Google, Resend and RevenueCat on their own global infrastructure, some of this data may be processed outside the EU/Switzerland, including in the United States, under appropriate safeguards.</p>
 <table>
     <tr><th>Provider</th><th>Purpose</th><th>Data shared</th><th>Location</th></tr>
-    <tr><td>Google Firebase (Authentication)</td><td>User sign-in</td><td>Email, name, profile photo</td><td>Google infrastructure, may include the US (SCCs / EU-US Data Privacy Framework)</td></tr>
+    <tr><td>Google Firebase (Authentication)</td><td>User sign-in</td><td>Email, name, profile photo (the photo is held by Google; CareRing does not store or show it)</td><td>Google infrastructure, may include the US (SCCs / EU-US Data Privacy Framework)</td></tr>
     <tr><td>Google Firebase (Cloud Messaging)</td><td>Push notifications</td><td>Device token, notification content</td><td>Google infrastructure, may include the US (SCCs / EU-US Data Privacy Framework)</td></tr>
-    <tr><td>Google Firebase (Crashlytics)</td><td>Crash reporting</td><td>Device info, crash logs (no health data)</td><td>Google infrastructure, may include the US (SCCs / EU-US Data Privacy Framework)</td></tr>
+    <tr><td>Google Firebase (Crashlytics)</td><td>Crash reporting</td><td>Device info, crash logs, your account identifier, a problem-report reference (no health data)</td><td>Google infrastructure, may include the US (SCCs / EU-US Data Privacy Framework)</td></tr>
     <tr><td>Google Firebase (Analytics)</td><td>Anonymous usage metrics — only if you opt in (Section 2.4)</td><td>Anonymous usage events (no health data, no advertising ID)</td><td>Google infrastructure, may include the US (SCCs / EU-US Data Privacy Framework)</td></tr>
-    <tr><td>Resend (email delivery)</td><td>Sending account, notification, and optional daily-digest emails</td><td>Your email address and email content; daily digests may include care-circle and care-recipient names, recent activity, and adherence summaries; for a household invite, the invited person's address (Section 2.6)</td><td>Sent from the EU (Ireland); Resend is a US company and may process data in the US (SCCs)</td></tr>
+    <tr><td>Resend (email delivery)</td><td>Sending account, notification, and optional daily-digest emails</td><td>Your email address and email content. A daily digest may include the care recipient's name, the number of doses taken and missed with their times, adherence percentages and the number of coming appointments. It never names a medication. For a household invite, the invited person's address (Section 2.6)</td><td>Sent from the EU (Ireland); Resend is a US company and may process data in the US (SCCs)</td></tr>
+    <tr><td>Google Cloud Platform (Cloud Run, Cloud Logging)</td><td>Application hosting and server logs</td><td>All app data while it is processed; your account identifier and IP address in server logs</td><td>Servers in europe-west1 (Belgium, EU). Server logs are stored by Google Cloud Logging and may be kept outside the EU (SCCs / EU-US Data Privacy Framework)</td></tr>
     <tr><td>Supabase</td><td>Managed database hosting</td><td>All app data (encrypted at rest)</td><td>Switzerland (eu-central-2, Zurich) — EU adequacy decision</td></tr>
-    <tr><td>RevenueCat</td><td>Subscription management</td><td>Anonymous user ID, purchase receipts, subscription status</td><td>US (SCCs / EU-US Data Privacy Framework)</td></tr>
+    <tr><td>RevenueCat</td><td>Subscription management; adding free Premium time from the referral program (Section 2.7)</td><td>Your account identifier (a random reference, not your name or email), purchase receipts, subscription status, the length of free Premium time</td><td>US (SCCs / EU-US Data Privacy Framework)</td></tr>
 </table>
 <p>We do not share health or care data with any third party for its own use. Your core care records are stored only on our EU-hosted application servers, our Swiss-hosted database (see Section 6), and your device. Limited care-related content may additionally pass through the notification and email providers listed above — for example, a reminder or a daily digest that names a care recipient — solely to deliver the messages you have set up.</p>
 
@@ -142,18 +161,20 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
     <li><strong>Application servers:</strong> Google Cloud Platform, region <code>europe-west1</code> (Belgium, EU). Data is encrypted in transit (TLS 1.2+). Sensitive personal fields are additionally encrypted at the application layer (AES-256-GCM) before storage, and data at rest is encrypted by our cloud database and storage providers.</li>
     <li><strong>Database:</strong> Hosted by Supabase, region <code>eu-central-2</code> (Zurich, Switzerland — covered by a European Commission adequacy decision; see Section 11). Data encrypted at rest by Supabase and in transit (TLS 1.2+).</li>
     <li><strong>Device:</strong> Local database encrypted with SQLCipher (AES-256). Sensitive preferences are encrypted using the Android Keystore where available. If the Keystore on a device does not work, the app keeps a few account identifiers without this extra encryption until it works again; the device's own storage protection still applies.</li>
-    <li><strong>Wear OS watch:</strong> The watch app receives your medication list, schedules, instructions, care recipient names and upcoming appointments from your phone. It has no internet access of its own. It keeps this data in encrypted storage on the watch; if the watch's Keystore does not work, the data is kept without this extra encryption until it works again. Google Play services, which carries the data between phone and watch, keeps its own copy in its storage on both devices.</li>
+    <li><strong>Wear OS watch:</strong> The watch app receives from your phone: your medication list with dosage, schedules, today's dose status and instructions, circle and care recipient names, and upcoming appointments (title, doctor, time). It has no internet access of its own. It keeps this data in encrypted storage on the watch; if the watch's Keystore does not work, the data is kept without this extra encryption until it works again. Google Play services, which carries the data between phone and watch, keeps its own copy in its storage on both devices.</li>
     <li><strong>Authentication:</strong> Firebase Authentication with Google Sign-In. We never see or store your Google password.</li>
     <li><strong>Access control:</strong> Role-based access within care circles (Owner, Admin, Member, Viewer).</li>
 </ul>
 
 <h2>7. Data Retention</h2>
 <ul>
-    <li>Your data is retained for as long as your account exists.</li>
+    <li>Your data is retained for as long as your account exists, with one exception: activity history (timeline) entries are deleted after 7 years.</li>
     <li>When you delete your account, the data described in Section 9 is permanently deleted within 30 days.</li>
     <li>Crash reports are retained for 90 days.</li>
     <li>Server logs are retained for 30 days.</li>
     <li>Household invites: see Section 2.6.</li>
+    <li>Technical markers of deleted records (no content) are kept for 12 months, so that all your devices can sync the deletion.</li>
+    <li>Referral records: kept after an account is deleted, but without a link to that account. The email hash of the person who used a code stays on the record (Section 2.7).</li>
 </ul>
 
 <h2>8. Your Rights (GDPR Articles 15-22)</h2>
@@ -172,20 +193,20 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
 <h2>9. Account Deletion</h2>
 <p>You can delete your account at any time from Settings within the app. This will:</p>
 <ul>
-    <li>Permanently delete the care circles you own, and the households where you are the only owner, with all data within them (including medication inventory)</li>
+    <li>Permanently delete the care circles you own, and the households where you are the only owner, with all data within them (including medication inventory). One exception: a circle you own inside a household that has another owner is not deleted. It passes to that owner with its data, so that the other members keep the care record</li>
     <li>Permanently delete your user profile and account data</li>
     <li>Remove you from care circles and households owned by other members. Your past entries in those shared circles (for example, activity and inventory history) are kept for the remaining members' records, but your name is removed from them</li>
     <li>Delete your authentication identity held by our authentication provider (Firebase Authentication)</li>
     <li>Request deletion of your subscription record held by our subscription processor (RevenueCat)</li>
     <li>Remove the app's local data from your phone and clear the data shown on your watch</li>
 </ul>
-<p>Deletion is permanent and cannot be undone. Deletion of the records held by Firebase and RevenueCat is carried out on a best-effort basis immediately after your account data is removed. Some non-identifying entries in shared care circles may be retained — without your name — so that the other members' care history stays intact.</p>
+<p>Deletion is permanent and cannot be undone. Deletion of the records held by Firebase and RevenueCat is carried out on a best-effort basis immediately after your account data is removed. Some non-identifying entries in shared care circles may be retained — without your name — so that the other members' care history stays intact. These entries keep a random account reference that no longer belongs to any account. If you are the person cared for in a circle that another member owns, the care record in that circle stays; ask the circle owner or us to delete it. When an account is deleted we keep one statistics row that holds no identifier (the date, the number of days since sign-up, whether a dose was ever logged, and whether the account was alone in its circles), and a technical record that the deletion at Firebase and RevenueCat was done or failed (the random account reference, the date and the result). If you used a referral code, a one-way code of your email address stays on the referral record, so that the same address cannot use a referral code again (Section 2.7).</p>
 
 <h2>10. Children's Privacy</h2>
 <p>You must be at least 18 years old to create a CareRing account. Care recipients whose information is entered in the app may be of any age, including minors — their information is entered and managed by a responsible adult caregiver, who must have the authority to provide it. CareRing is not intended to be used directly by anyone under 18, and we do not knowingly allow a person under 18 to create their own account. If you believe someone under 18 has created an account, please contact us and we will delete it.</p>
 
 <h2>11. International Data Transfers</h2>
-<p>Our application servers run in the EU on Google Cloud Platform (<code>europe-west1</code>, Belgium). Our database is hosted by Supabase in Switzerland (<code>eu-central-2</code>, Zurich). Switzerland is not part of the EU/EEA, but the European Commission has granted it an adequacy decision, so storing your data there is a lawful transfer under GDPR Article 45 and your data receives protection equivalent to EU standards. Beyond this, some limited data — push notifications, emails (including daily digests that may name a care recipient), crash reports, opt-in analytics, and subscription status — is handled by Google (Firebase), Resend (email) and RevenueCat and may be processed outside the EU/Switzerland, including in the United States, under appropriate safeguards (Standard Contractual Clauses and/or the EU-US Data Privacy Framework). Your core care records in the database remain in Switzerland.</p>
+<p>Our application servers run in the EU on Google Cloud Platform (<code>europe-west1</code>, Belgium). Our database is hosted by Supabase in Switzerland (<code>eu-central-2</code>, Zurich). Switzerland is not part of the EU/EEA, but the European Commission has granted it an adequacy decision, so storing your data there is a lawful transfer under GDPR Article 45 and your data receives protection equivalent to EU standards. Beyond this, some limited data — push notifications, emails (including daily digests that may name a care recipient), crash reports, opt-in analytics, subscription status and server logs — is handled by Google (Firebase and Cloud Logging), Resend (email) and RevenueCat and may be processed outside the EU/Switzerland, including in the United States, under appropriate safeguards (Standard Contractual Clauses and/or the EU-US Data Privacy Framework). Your core care records in the database remain in Switzerland.</p>
 
 <h2>12. Changes to This Policy</h2>
 <p>We may update this Privacy Policy from time to time. We will notify you of material changes through the app or by email. The "Last updated" date at the top reflects the most recent revision.</p>
