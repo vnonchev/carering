@@ -22,7 +22,7 @@
 <a href="/" class="back">&larr; Back to CareRing</a>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: November 16, 2026</p>
+<p class="updated">Last updated: December 7, 2026</p>
 
 <p>CareRing ("we", "us", "our") is a family caregiver coordination app operated by Vasil Nonchev, based in Sofia, Bulgaria. This Privacy Policy explains how we collect, use, store, and protect your personal data when you use the CareRing mobile application, the Wear OS companion app and related services.</p>
 
@@ -109,13 +109,26 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
     <li>So that one person can use a referral code only once, we keep a one-way code (a keyed hash) of the email address of the person who used the code on the referral record. This hash stays after that account is deleted. It cannot be turned back into the address. Apart from this hash, the referral record keeps no link to a deleted account.</li>
 </ul>
 
+<h3 id="voice">2.8 Logging Doses by Voice (optional)</h3>
+<p>You can log a dose by speaking, on the phone or on the watch, for example "I gave Mum her Aspirin at 8". Voice logging stays off until you agree on the screen shown before the first use.</p>
+<ul>
+    <li><strong>Your voice.</strong> The speech service of your phone or watch (usually Google's) turns your voice into text. CareRing does not record, receive or keep any audio. The app asks for microphone access only because Android needs it to start this speech service. Google's privacy policy applies to this step, and your Google settings decide whether the audio is processed on the device or on Google's servers.</li>
+    <li><strong>What we send.</strong> The app sends to our server the text you said or typed (at most 200 characters), the speech language, your local time and time zone, and a list of the doses you may mean: medicine name and strength, the dose time, whether it is already logged today, and the names of the person cared for and of the care circle. On the phone the list covers the circle you have open; from the watch it covers every circle where you may log doses. Text spoken on the watch goes to your phone first, through Google Play services.</li>
+    <li><strong>Our AI provider.</strong> Our server sends this to Anthropic (Section 5.2), which finds the doses you meant. We do not send your name, your email address or your account identifier to Anthropic.</li>
+    <li><strong>What happens next.</strong> If the AI is sure about 1 to 3 doses you gave, they are logged at once and you can undo them for a few seconds. In every other case you choose the doses and tap to log them. A logged dose becomes part of your care data, like a dose you log by hand. AI can be wrong: check what was logged.</li>
+    <li><strong>What we keep.</strong> Our server does not store the text or the dose list and does not write them to its logs. It keeps: a count of your voice uses per day and the cost of the AI calls per month, under a one-way code (a keyed hash) of your email address, deleted after 2 months; the version and time of your voice consent; and server log lines with your account identifier, the time, the number of doses and the cost, never the text or a name (kept 30 days).</li>
+    <li><strong>At Anthropic.</strong> Anthropic processes the data for us as our processor and may not use it to train its models. It deletes it within 30 days. If its automated safety systems flag a request as a possible breach of its usage policy, it may keep that request for up to 2 years.</li>
+    <li><strong>Your choice.</strong> Voice logging is optional; you can always log a dose by tapping. You can withdraw your consent at any time in Settings &rarr; Voice logging &rarr; Withdraw consent. After that, nothing more is sent. Doses already logged stay.</li>
+    <li><strong>Other people's data.</strong> The text and the list usually name the person you care for. Use voice logging only for people whose health data you may share with CareRing.</li>
+</ul>
+
 <h2>3. Legal Basis for Processing (GDPR Article 6)</h2>
 <ul>
     <li><strong>Consent</strong> — You voluntarily provide health and care data by entering it into the app. Optional analytics (Section 2.4) runs only with your explicit opt-in consent.</li>
     <li><strong>Contract performance</strong> — Processing is necessary to provide the CareRing service you signed up for, including the referral program when you share or use a code (Section 2.7).</li>
     <li><strong>Legitimate interest</strong> — Crash reporting and technical diagnostics to maintain service quality; delivering a household invite to the email address you enter (Section 2.6); keeping the email hash on a referral record so that the reward cannot be claimed twice (Section 2.7).</li>
 </ul>
-<p>Health data is processed under GDPR Article 9(2)(a) — explicit consent. You may withdraw consent at any time by deleting your account.</p>
+<p>Health data is processed under GDPR Article 9(2)(a) — explicit consent. You may withdraw consent at any time by deleting your account. Voice logging (Section 2.8) has its own explicit consent under Article 9(2)(a), which you give on the screen before the first use. It covers sending the voice text and the dose list to our AI provider. You can withdraw it in Settings without deleting your account; this stops voice logging only.</p>
 
 <h2>4. How We Use Your Data</h2>
 <ul>
@@ -125,6 +138,7 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
     <li>Generate care reports (PDF export) when you request them</li>
     <li>If no phone in the circle can receive a push notification, send the same short notice by email. We also send a welcome email when you join a circle. Daily digest emails and critical-dose emails are sent only if you turn them on</li>
     <li>Share with AI (Premium): the app builds a text summary on your phone. We do not send it to any AI service. It leaves your phone only when you share or copy it, and then the privacy rules of the app you choose apply</li>
+    <li>Voice logging (optional, Section 2.8): our AI provider matches what you said to your doses. Nothing is sent before you agree to it</li>
     <li>Monitor app crashes and fix bugs</li>
 </ul>
 <p><strong>We do NOT:</strong></p>
@@ -132,7 +146,7 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
     <li>Sell your data to anyone</li>
     <li>Use your data for advertising</li>
     <li>Share your data with data brokers</li>
-    <li>Use your health data for profiling or automated decision-making</li>
+    <li>Use your health data for profiling, or for automated decisions with legal or similarly significant effects on you (voice logging only logs the doses you named, and you can undo them)</li>
     <li>Train AI or machine learning models on your data</li>
 </ul>
 
@@ -142,7 +156,7 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
 <p>When you join a care circle, other members of that circle can see the care data within it (medications, tasks, check-ins, notes, medical info). You control which circles you join. You can leave a circle at any time, unless you are its owner; the owner can delete the circle. Members of your household can see the household's medication cabinet: medication names, stock, batches, storage locations and inventory history.</p>
 
 <h3>5.2 Third-party service providers</h3>
-<p>The providers below act only as processors on our behalf. Because Google Firebase, Resend and RevenueCat are operated by Google, Resend and RevenueCat on their own global infrastructure, some of this data may be processed outside the EU/Switzerland, including in the United States, under appropriate safeguards.</p>
+<p>The providers below act only as processors on our behalf. Because Google Firebase, Resend, RevenueCat and Anthropic are operated by Google, Resend, RevenueCat and Anthropic on their own global infrastructure, some of this data may be processed outside the EU/Switzerland, including in the United States, under appropriate safeguards.</p>
 <table>
     <tr><th>Provider</th><th>Purpose</th><th>Data shared</th><th>Location</th></tr>
     <tr><td>Google Firebase (Authentication)</td><td>User sign-in</td><td>Email, name, profile photo (the photo is held by Google; CareRing does not store or show it)</td><td>Google infrastructure, may include the US (SCCs / EU-US Data Privacy Framework)</td></tr>
@@ -153,8 +167,9 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
     <tr><td>Google Cloud Platform (Cloud Run, Cloud Logging)</td><td>Application hosting and server logs</td><td>All app data while it is processed; your account identifier and IP address in server logs</td><td>Servers in europe-west1 (Belgium, EU). Server logs are stored by Google Cloud Logging and may be kept outside the EU (SCCs / EU-US Data Privacy Framework)</td></tr>
     <tr><td>Supabase</td><td>Managed database hosting</td><td>All app data (encrypted at rest)</td><td>Switzerland (eu-central-2, Zurich) — EU adequacy decision</td></tr>
     <tr><td>RevenueCat</td><td>Subscription management; adding free Premium time from the referral program (Section 2.7)</td><td>Your account identifier (a random reference, not your name or email), purchase receipts, subscription status, the length of free Premium time</td><td>US (SCCs / EU-US Data Privacy Framework)</td></tr>
+    <tr><td>Anthropic (Claude API)</td><td>Voice logging: finding the doses you named (Section 2.8), only after your consent</td><td>The voice text, speech language, local time and time zone, and the dose list (medicine names and strength, dose times, whether logged today, names of the person cared for and of the care circle). Not your account identifier, your name or your email</td><td>United States (SCCs). Deleted within 30 days; up to 2 years if flagged by its safety systems. Not used to train AI</td></tr>
 </table>
-<p>We do not share health or care data with any third party for its own use. Your core care records are stored only on our EU-hosted application servers, our Swiss-hosted database (see Section 6), and your device. Limited care-related content may additionally pass through the notification and email providers listed above — for example, a reminder or a daily digest that names a care recipient — solely to deliver the messages you have set up.</p>
+<p>We do not share health or care data with any third party for its own use. Your core care records are stored only on our EU-hosted application servers, our Swiss-hosted database (see Section 6), and your device. Limited care-related content may additionally pass through the notification and email providers listed above — for example, a reminder or a daily digest that names a care recipient — solely to deliver the messages you have set up. If you use voice logging, the voice text and the dose list also pass through our AI provider (Anthropic), only to find the doses you named (Section 2.8).</p>
 
 <h2>6. Data Storage &amp; Security</h2>
 <ul>
@@ -175,6 +190,7 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
     <li>Household invites: see Section 2.6.</li>
     <li>Technical markers of deleted records (no content) are kept for 12 months, so that all your devices can sync the deletion.</li>
     <li>Referral records: kept after an account is deleted, but without a link to that account. The email hash of the person who used a code stays on the record (Section 2.7).</li>
+    <li>Voice logging: we do not store the voice text or the dose list. Daily and monthly voice counts are kept for 2 months (Section 2.8). Anthropic deletes its copy within 30 days, or keeps it up to 2 years if its safety systems flag it. Your voice consent record is kept until you withdraw it or delete your account.</li>
 </ul>
 
 <h2>8. Your Rights (GDPR Articles 15-22)</h2>
@@ -186,7 +202,7 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
     <li><strong>Data portability</strong> — Export your data in a machine-readable format (JSON)</li>
     <li><strong>Restriction</strong> — Request that we limit processing of your data</li>
     <li><strong>Objection</strong> — Object to processing based on legitimate interest</li>
-    <li><strong>Withdraw consent</strong> — Withdraw consent at any time by deleting your account</li>
+    <li><strong>Withdraw consent</strong> — Withdraw consent at any time by deleting your account. Consent for voice logging and for analytics can also be withdrawn in the app settings, without deleting your account</li>
 </ul>
 <p>To exercise any of these rights, use the in-app settings or contact us at <a href="mailto:privacy@carering.app">privacy@carering.app</a>. We will respond within 30 days.</p>
 
@@ -200,13 +216,13 @@ Email: <a href="mailto:privacy@carering.app">privacy@carering.app</a></p>
     <li>Request deletion of your subscription record held by our subscription processor (RevenueCat)</li>
     <li>Remove the app's local data from your phone and clear the data shown on your watch</li>
 </ul>
-<p>Deletion is permanent and cannot be undone. Deletion of the records held by Firebase and RevenueCat is carried out on a best-effort basis immediately after your account data is removed. Some non-identifying entries in shared care circles may be retained — without your name — so that the other members' care history stays intact. These entries keep a random account reference that no longer belongs to any account. If you are the person cared for in a circle that another member owns, the care record in that circle stays; ask the circle owner or us to delete it. When an account is deleted we keep one statistics row that holds no identifier (the date, the number of days since sign-up, whether a dose was ever logged, and whether the account was alone in its circles), and a technical record that the deletion at Firebase and RevenueCat was done or failed (the random account reference, the date and the result). If you used a referral code, a one-way code of your email address stays on the referral record, so that the same address cannot use a referral code again (Section 2.7).</p>
+<p>Deletion is permanent and cannot be undone. Deletion of the records held by Firebase and RevenueCat is carried out on a best-effort basis immediately after your account data is removed. Some non-identifying entries in shared care circles may be retained — without your name — so that the other members' care history stays intact. These entries keep a random account reference that no longer belongs to any account. If you are the person cared for in a circle that another member owns, the care record in that circle stays; ask the circle owner or us to delete it. When an account is deleted we keep one statistics row that holds no identifier (the date, the number of days since sign-up, whether a dose was ever logged, and whether the account was alone in its circles), and a technical record that the deletion at Firebase and RevenueCat was done or failed (the random account reference, the date and the result). If you used a referral code, a one-way code of your email address stays on the referral record, so that the same address cannot use a referral code again (Section 2.7). Voice usage counts kept under a one-way code of your email address stay until they are 2 months old (Section 2.8), so that deleting and re-creating an account does not reset the daily voice limit.</p>
 
 <h2>10. Children's Privacy</h2>
 <p>You must be at least 18 years old to create a CareRing account. Care recipients whose information is entered in the app may be of any age, including minors — their information is entered and managed by a responsible adult caregiver, who must have the authority to provide it. CareRing is not intended to be used directly by anyone under 18, and we do not knowingly allow a person under 18 to create their own account. If you believe someone under 18 has created an account, please contact us and we will delete it.</p>
 
 <h2>11. International Data Transfers</h2>
-<p>Our application servers run in the EU on Google Cloud Platform (<code>europe-west1</code>, Belgium). Our database is hosted by Supabase in Switzerland (<code>eu-central-2</code>, Zurich). Switzerland is not part of the EU/EEA, but the European Commission has granted it an adequacy decision, so storing your data there is a lawful transfer under GDPR Article 45 and your data receives protection equivalent to EU standards. Beyond this, some limited data — push notifications, emails (including daily digests that may name a care recipient), crash reports, opt-in analytics, subscription status and server logs — is handled by Google (Firebase and Cloud Logging), Resend (email) and RevenueCat and may be processed outside the EU/Switzerland, including in the United States, under appropriate safeguards (Standard Contractual Clauses and/or the EU-US Data Privacy Framework). Your core care records in the database remain in Switzerland.</p>
+<p>Our application servers run in the EU on Google Cloud Platform (<code>europe-west1</code>, Belgium). Our database is hosted by Supabase in Switzerland (<code>eu-central-2</code>, Zurich). Switzerland is not part of the EU/EEA, but the European Commission has granted it an adequacy decision, so storing your data there is a lawful transfer under GDPR Article 45 and your data receives protection equivalent to EU standards. Beyond this, some limited data — push notifications, emails (including daily digests that may name a care recipient), crash reports, opt-in analytics, subscription status, server logs, and, if you use voice logging, the voice text and dose list — is handled by Google (Firebase and Cloud Logging), Resend (email), RevenueCat and Anthropic (voice logging) and may be processed outside the EU/Switzerland, including in the United States, under appropriate safeguards (Standard Contractual Clauses and/or the EU-US Data Privacy Framework). Data for voice logging is sent to Anthropic in the United States under the Standard Contractual Clauses. Your core care records in the database remain in Switzerland.</p>
 
 <h2>12. Changes to This Policy</h2>
 <p>We may update this Privacy Policy from time to time. We will notify you of material changes through the app or by email. The "Last updated" date at the top reflects the most recent revision.</p>
